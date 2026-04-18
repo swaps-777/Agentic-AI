@@ -84,7 +84,7 @@ logger.info("All LangChain components imported")
 logger.info("Initializing the LLM (OpenAI GPT)...")
 
 llm = ChatOpenAI(
-    model="gpt-4.1-mini",
+    model="gpt-4o-mini",
     temperature=0.7,
     verbose=True,
 )
